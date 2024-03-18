@@ -1,0 +1,9 @@
+- [x] js
+- [ ] jsx
+- [x] ts
+- [ ] tsx
+- [x] vue-js
+- [ ] vue-jsx
+- [ ] vue-ts
+- [ ] vue-tsx
+- [ ] vue-styles
